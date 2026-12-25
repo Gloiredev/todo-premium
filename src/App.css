@@ -1,0 +1,80 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #0b0b12;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 35px 40px;
+  overflow-x: hidden;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 40px;
+}
+
+.welcome-label {
+  color: #8b5cf6;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.top-header h1 {
+  color: white;
+  font-size: 27px;
+  margin: 0;
+}
+
+.header-date {
+  color: #9292a7;
+  font-size: 13px;
+}
+
+.welcome-card {
+  min-height: 220px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 35px;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(139, 92, 246, 0.25),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #191927, #12121e);
+
+  border: 1px solid #29293d;
+  border-radius: 18px;
+}
+
+.welcome-badge {
+  color: #b9a0ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.welcome-card h2 {
+  color: white;
+  font-size: 32px;
+  margin: 15px 0 10px;
+}
+
+.welcome-card p {
+  color: #9999ad;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 450px;
+}
