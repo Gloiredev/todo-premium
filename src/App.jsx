@@ -1,9 +1,15 @@
 import { useState } from "react";
+
 import Sidebar from "./components/layout/Sidebar";
+import Header from "./components/layout/Header";
+import StatisticsCards from "./features/statistics/StatisticsCards";
+import UpcomingTasks from "./features/tasks/UpcomingTasks";
+
 import "./App.css";
 
 function App() {
   const [collapsed, setCollapsed] = useState(false);
+  const [search, setSearch] = useState("");
 
   return (
     <div className="app-container">
@@ -15,20 +21,17 @@ function App() {
 
       <main className="main-content">
 
-        <header className="top-header">
-          <div>
-            <p className="welcome-label">WELCOME BACK</p>
-            <h1>Dashboard</h1>
-          </div>
-
-          <div className="header-date">
-            Your productivity space ✨
-          </div>
-        </header>
+        <Header
+          title="Dashboard"
+          description="Manage your productivity and stay focused."
+          searchValue={search}
+          onSearchChange={setSearch}
+        />
 
         <section className="dashboard-content">
 
           <div className="welcome-card">
+
             <div>
               <span className="welcome-badge">
                 YOUR WORKSPACE
@@ -41,8 +44,10 @@ function App() {
                 and accomplish more.
               </p>
             </div>
-          </div>
 
+          </div>
+          <StatisticsCards />
+          <UpcomingTasks />
         </section>
 
       </main>
